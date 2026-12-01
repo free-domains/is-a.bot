@@ -3,8 +3,7 @@
     "username": "libinvm20"
   },
   "records": {
-    "CNAME": [
-      "redirect-minenotfy.onrender.com"
-    ]
-  }
+    "CNAME": "redirect-minenotfy.onrender.com"
+  },
+  "proxied": false
 }
