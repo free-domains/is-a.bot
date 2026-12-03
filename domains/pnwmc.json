@@ -4,6 +4,6 @@
     "email": "eaglerwaterfall@proton.me"
   },
   "records": {
-    "A": "5.183.8.27"
+    "A": ["5.183.8.27"]
   }
 }
