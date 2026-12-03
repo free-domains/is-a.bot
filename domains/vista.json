@@ -1,9 +1,8 @@
 {
-  "owner": {
-    "username": "Blizzardicy",
-    "email": "bl4zz.exe@gmail.com"
-  },
-  "records": {
-    "CNAME": "05684140ee09de98.vercel-dns-017.com"
-  }
+    "owner": {
+        "username": "BlizzardIcy"
+    },
+    "records": {
+        "CNAME": "vistabot.pages.dev"
+    }
 }
