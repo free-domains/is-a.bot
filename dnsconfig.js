@@ -1,6 +1,6 @@
 var domainName = "is-a.bot";
 var registrar = NewRegistrar("none");
-var dnsProvider = DnsProvider(NewDnsProvider("cloudflare"));
+var dnsProvider = DnsProvider(NewDnsProvider("cloudflare"), 0);
 
 function getDomainsList(filesPath) {
     var result = [];
@@ -134,22 +134,27 @@ for (var subdomain in domains) {
 records.push(TXT("_zone-updated", "\"" + Date.now().toString() + "\""));
 
 var ignored = [
-    IGNORE("\\*", "A"),
     IGNORE("*._domainkey", "TXT"),
     IGNORE("@", "*"),
     IGNORE("_acme-challenge", "TXT"),
+    IGNORE("_discord", "TXT"),
     IGNORE("_dmarc", "TXT"),
     IGNORE("_gh-free-domains-o", "TXT"),
     IGNORE("_gh-free-domains-o.**", "TXT"),
     IGNORE("_github-pages-challenge-free-domains", "TXT"),
     IGNORE("_github-pages-challenge-free-domains.**", "TXT"),
-    IGNORE("_psl", "TXT")
+    IGNORE("_psl", "TXT"),
+    IGNORE("cf-bounce", "MX,TXT")
 ];
 
+// Ignore internal domains
 var internal = require("./util/internal.json");
 
 internal.forEach(function(subdomain) {
     ignored.push(IGNORE(subdomain, "*"));
 });
+
+// Wildcard record
+records.push(A("*", IP("192.0.2.1"), CF_PROXY_ON));
 
 D(domainName, registrar, dnsProvider, records, ignored);
