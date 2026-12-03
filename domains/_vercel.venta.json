@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "MagnuX-MX"
+    "username": "MagnuX-MX",
+    "email": "magnuxdev@gmail.com"
   },
   "records": {
     "TXT": "vc-domain-verify=venta.is-a.bot,9ef7aacb12c365e46cd5"
