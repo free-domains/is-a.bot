@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "phonullphonull-cell",
+    "email": "eve85@muse.ai"
+  },
+  "proxied": true,
+  "records": {
+    "CNAME": "eve-muse.pages.dev"
+  }
+}
