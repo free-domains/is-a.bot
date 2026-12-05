@@ -1,0 +1,17 @@
+{
+  "owner": {
+    "username": "enflure"
+  },
+  "records": {
+    "A": [
+      "51.255.71.184"
+    ],
+    "MX": [
+      {
+        "priority": 10,
+        "target": "tgqa-mail.is-a.bot"
+      }
+    ]
+  },
+  "description": "QA lab mail endpoint"
+}
