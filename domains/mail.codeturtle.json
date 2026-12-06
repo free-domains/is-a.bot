@@ -1,0 +1,8 @@
+{
+  "owner": {
+    "username": "ansh-dhanani"
+  },
+  "records": {
+    "TXT": "v=spf1 -all"
+  }
+}
