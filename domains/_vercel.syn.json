@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "georgesmaks"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=syn.is-a.bot,a30bad16c14a3b652bdd"
+  },
+  "proxied": false
+}
