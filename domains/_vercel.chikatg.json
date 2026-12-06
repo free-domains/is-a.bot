@@ -1,8 +1,8 @@
 {
-	"owner": {
-		"username": "KMohZaid"
-	},
-	"records": {
-		"TXT": "vc-domain-verify=chikatg.is-a.bot,d0357d32cc91eda72956"
-	}
+  "owner": {
+    "username": "KMohZaid"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=chikatg.is-a.bot,d0357d32cc91eda72956"
+  }
 }
