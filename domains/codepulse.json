@@ -1,10 +1,9 @@
 {
-  "description": "CodePulse — Local-first AI Code Review, 36-language AST Blast-Radius & 18-Tool MCP Platform",
-  "repo": "https://github.com/codepulse-oss/CodePulse",
   "owner": {
-    "username": "ymorningstar"
+    "username": "ymorningstar",
+    "email": "youssifabdo902@gmail.com"
   },
-  "record": {
+  "records": {
     "CNAME": "codepulse-oss.github.io"
   }
 }
