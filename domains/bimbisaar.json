@@ -1,9 +1,10 @@
 {
   "owner": {
-    "username": "bimbisaar",
-    "email": "bimbisaarbhateofficial@gmail.com"
+    "username": "bimbisaar"
   },
   "records": {
-    "TXT": "vc-domain-verify=bimbisaar.is-a.dev,ce92232f00b217392c23"
+    "A": [
+      "216.198.79.1"
+    ]
   }
 }
