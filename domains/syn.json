@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "georgesmaks"
+    "username": "georgesmaks",
+    "email": "smaksjo42@gmail.com"
   },
   "records": {
     "CNAME": "3a0323236521058e.vercel-dns-017.com"
