@@ -1,0 +1,11 @@
+{
+  "owner": {
+    "username": "ismalawy-app",
+    "email": "ismalawy.app@gmail.com"
+  },
+  "records": {
+    "CNAME": {
+      "value": "ismalawy-web.pages.dev"
+    }
+  }
+}
