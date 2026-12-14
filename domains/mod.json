@@ -1,11 +1,25 @@
 {
-  "repo": "https://github.com/iSudoJake/modbot/",
+  "repo": "https://github.com/yapmb/modbot/",
   "owner": {
     "username": "jacobrdale",
     "email": "SudoJake@proton.me",
     "Yapin'": "jake1"
   },
   "records": {
-    "CNAME": "iSudoJake.github.io"
+    "CNAME": "iSudoJake.github.io",
+    "MX": [
+      {
+        "target": "route1.mx.cloudflare.net",
+        "priority": 74
+      },
+      {
+        "target": "route2.mx.cloudflare.net",
+        "priority": 87
+      },
+      {
+        "target": "route3.mx.cloudflare.net",
+        "priority": 76
+      }
+    ]
   }
 }
