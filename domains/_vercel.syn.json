@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "georgesmaks",
+    "email": "smaksjo42@gmail.com"
+  },
+  "description": "Vercel ownership verification proof for syn.is-a.bot. Vercel requires this token at the parent-zone TXT name _vercel.is-a.bot; please copy the TXT value to that zone-level record.",
+  "records": {
+    "TXT": "vc-domain-verify=syn.is-a.bot,a30bad16c14a3b652bdd"
+  }
+}
