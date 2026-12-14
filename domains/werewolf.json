@@ -1,0 +1,11 @@
+{
+    "description": "Narrator-free multiplayer Werewolf game played in person with friends. The AI narrator runs the night phases so nobody has to sit out as moderator.",
+    "repo": "https://github.com/amanbrar1999/werewolf",
+    "owner": {
+        "username": "amanbrar1999",
+        "email": "aman.brar1999@outlook.com"
+    },
+    "record": {
+        "CNAME": "werewolf-pl3c.onrender.com"
+    }
+}
