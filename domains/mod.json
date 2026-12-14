@@ -9,17 +9,18 @@
     "CNAME": "iSudoJake.github.io",
     "MX": [
       {
-        "target": "route1.mx.cloudflare.net",
-        "priority": 74
+        "target": "isaac.mx.cloudflare.net",
+        "priority": 13,
       },
       {
-        "target": "route2.mx.cloudflare.net",
-        "priority": 87
+        "target": "linda.mx.cloudflare.net",
+        "priority": 45
       },
       {
-        "target": "route3.mx.cloudflare.net",
-        "priority": 76
+        "target": "",
+        "priority": 91
       }
-    ]
+    ],
+    "TXT": "v=spf1 include:_spf.mx.cloudflare.net include:relay.mailchannels.net ~all"
   }
 }
