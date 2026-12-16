@@ -1,0 +1,13 @@
+{
+  "owner": {
+    "username": "bitchballout",
+    "email": "max928797@gmail.com"
+  },
+  "records": {
+    "CNAME": "yoio-2tq.pages.dev",
+    "TXT": [
+      "google-site-verification=f7Djs2NfYHVRWSO10ydqtQ4VC41Lzt6q12jOHyYeswA"
+    ]
+  },
+  "proxied": true
+}
