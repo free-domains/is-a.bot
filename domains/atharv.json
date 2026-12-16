@@ -1,0 +1,9 @@
+{
+  "owner": {
+    "username": "your-github-username",
+    "email": "ag-assistant@tutanota.de"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
