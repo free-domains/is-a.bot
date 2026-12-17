@@ -5,5 +5,5 @@
     "records": {
         "CNAME": "tacksanbot.onrender.com"
     },
-    "proxied": true
+    "proxied": false
 }
