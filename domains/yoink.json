@@ -1,1 +1,11 @@
-{"description": "Yoink Bot — free Telegram video and audio downloader bot (@yoinkdownloader_bot)", "repo": "https://github.com/saha-likhon/yoink-bot-site", "owner": {"username": "saha-likhon", "email": "sahalikhon.official@gmail.com"}, "record": {"CNAME": "saha-likhon.github.io"}}
+{
+  "description": "Yoink Bot — free Telegram video and audio downloader bot (@yoinkdownloader_bot)",
+  "repo": "https://github.com/saha-likhon/yoink-bot-site",
+  "owner": {
+    "username": "saha-likhon",
+    "email": "sahalikhon.official@gmail.com"
+  },
+  "records": {
+    "CNAME": "saha-likhon.github.io"
+  }
+}
