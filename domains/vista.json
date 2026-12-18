@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "BlizzardIcy"
-    },
-    "records": {
-        "CNAME": "vistabot.pages.dev"
-    }
+  "owner": {
+    "username": "BlizzardIcy"
+  },
+  "records": {
+    "CNAME": "vistabot.pages.dev"
+  }
 }
