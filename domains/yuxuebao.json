@@ -4,6 +4,7 @@
     "email": "yuxuebao@msn.com"
   },
   "records": {
-    "URL": "https://yuxuebao.github.io/"
-  }
+    "CNAME": "yuxuebao.github.io"
+  },
+  "proxied": false
 }
