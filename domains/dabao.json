@@ -1,1 +1,8 @@
-
+{
+  "owner": {
+    "username": "dabao"
+  },
+  "records": {
+    "CNAME": "my-r2-explorer.yuxuebao.workers.dev"
+  }
+}
