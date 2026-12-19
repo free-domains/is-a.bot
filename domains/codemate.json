@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "termalk-x"
+    "username": "termalk-x",
+    "email": "xiaolintifeng980@gmail.com"
   },
   "records": { 
     "CNAME": "termalk-x.github.io" 
