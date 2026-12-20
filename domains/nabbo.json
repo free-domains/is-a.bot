@@ -1,0 +1,11 @@
+{
+  "description": "Nabbo Bot — free Telegram video and audio downloader bot (@nabdownloader_bot)",
+  "owner": {
+    "email": "sahalikhon.official@gmail.com",
+    "username": "saha-likhon"
+  },
+  "records": {
+    "CNAME": "saha-likhon.github.io"
+  },
+  "repo": "https://github.com/saha-likhon/nabbo-bot-site"
+}
