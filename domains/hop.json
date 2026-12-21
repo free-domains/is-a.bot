@@ -1,6 +1,8 @@
 {
   "owner": {
-    "username": "joox10"
+    "username": "joox10",
+    "email": "joox10dev@gmail.com",
+    "discord": "joox.10"
   },
   "records": {
     "CNAME": "b4c274da15274456.vercel-dns-017.com"
