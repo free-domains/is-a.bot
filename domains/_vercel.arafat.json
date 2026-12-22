@@ -2,8 +2,7 @@
   "owner": {
     "username": "Arafat-Core"
   },
-  "record": {
+  "records": {
     "TXT": "vc-domain-verify=arafat.is-a.bot,fa308f68c7fb3c0fff4f"
-  },
-  "proxied": false
+  }
 }

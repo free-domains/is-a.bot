@@ -2,8 +2,7 @@
   "owner": {
     "username": "Arafat-Core"
   },
-  "record": {
+  "records": {
     "CNAME": "561cdad98471c8cc.vercel-dns-017.com"
-  },
-  "proxied": false
+  }
 }
