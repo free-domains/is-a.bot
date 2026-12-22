@@ -4,6 +4,6 @@
     "email": "spshree@proton.me"
   },
   "records": {
-      "A": ["152.53.53.68"]
+    "CNAME": ["px.co.endercloud.in"]
   }
 }
