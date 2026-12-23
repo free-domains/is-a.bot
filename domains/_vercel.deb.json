@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "debk108"
-    },
-    "records": {
-        "TXT": "vc-domain-verify=deb.is-a.bot,7d0bf1b7424389472af1"
-    }
+  "owner": {
+    "username": "debk108"
+  },
+  "records": {
+    "TXT": "vc-domain-verify=deb.is-a.bot,7d0bf1b7424389472af1"
+  }
 }

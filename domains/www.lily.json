@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "ittzspsv"
-    },
-    "records": {
-        "CNAME": "lilybot.netlify.app"
-    }
+  "owner": {
+    "username": "ittzspsv"
+  },
+  "records": {
+    "CNAME": "lilybot.netlify.app"
+  }
 }
