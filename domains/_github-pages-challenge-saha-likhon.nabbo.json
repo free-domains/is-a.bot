@@ -1,0 +1,11 @@
+{
+  "description": "GitHub Pages domain verification for nabbo.is-a.bot",
+  "owner": {
+    "email": "sahalikhon.official@gmail.com",
+    "username": "saha-likhon"
+  },
+  "records": {
+    "TXT": "d2bff28049034ef455c61ecc65e5fe"
+  },
+  "repo": "https://github.com/saha-likhon/nabbo-bot-site"
+}
