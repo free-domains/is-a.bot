@@ -3,7 +3,7 @@
     "username": "sandeepannandi"
   },
   "records": {
-    "CNAME": "hob-chat.onrender.com"
+    "CNAME": "hob-app.netlify.app"
   },
   "proxied": false
 }
