@@ -4,6 +4,20 @@
     "discord": "linxs010"
   },
   "records": {
-    "CNAME": "linuslozada.github.io"
+    "URL": "https://linuslozada.github.io/",
+    "MX": [
+      {
+        "target": "mx01.mail.icloud.com",
+        "priority": 10
+      },
+      {
+        "target": "mx02.mail.icloud.com",
+        "priority": 10
+      }
+    ],
+    "TXT": [
+      "v=spf1 include:icloud.com ~all",
+      "apple-domain=zDhYRi5iLT46Mxac"
+    ]
   }
 }
