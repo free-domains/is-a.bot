@@ -1,1 +1,8 @@
-{  "owner": {    "username": "TaKi520"  },  "records": {    "CNAME": "jacklab.cv"  }}
+{
+  "owner": {
+    "username": "TaKi520"
+  },
+  "records": {
+    "CNAME": "taki520.github.io"
+  }
+}
