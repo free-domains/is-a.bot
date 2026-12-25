@@ -1,0 +1,10 @@
+{
+    "owner": {
+        "email": "soren236@proton.me",
+        "username": "soren236"
+    },
+    "proxied": true,
+    "records": {
+        "CNAME": "soren-is-a-bot.pages.dev"
+    }
+}
