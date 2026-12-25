@@ -4,9 +4,6 @@
     "email": "aurafx.gg@gmail.com"
   },
   "records": {
-    "CNAME": "vercel-dns-017.com",
-    "TXT": {
-      "_vercel": "vc-domain-verify=auraly.is-a.bot,c137cf450e4f61d36bd6"
-    }
+    "CNAME": "vercel-dns-017.com"
   }
 }
