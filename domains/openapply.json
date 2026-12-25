@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "omkhalane"
+    "username": "omkhalane",
+    "email": "openapplybot@gmail.com"
   },
   "records": {
     "CNAME": "openapplybot.pages.dev"
