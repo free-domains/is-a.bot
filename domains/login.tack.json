@@ -3,7 +3,7 @@
         "username": "TACK2427"
     },
     "records": {
-        "CNAME": "login.tack2427.f5.si"
+        "CNAME": "tack2427.github.io"
     },
-    "proxied": true
+    "proxied": false
 }
