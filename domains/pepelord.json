@@ -1,0 +1,10 @@
+{
+  "description": "Pepe Lord Discord bot dashboard",
+  "repo": "https://github.com/kaileyventures/pepelord-bot",
+  "owner": {
+    "username": "kaileyventures"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
