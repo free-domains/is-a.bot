@@ -3,7 +3,7 @@
         "email": "soren236@proton.me",
         "username": "soren236"
     },
-    "proxied": true,
+    "proxied": false,
     "records": {
         "CNAME": "soren-is-a-bot.pages.dev"
     }
