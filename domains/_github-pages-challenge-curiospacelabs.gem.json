@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "ctrlaltspace",
-        "email": "curiospacelabs@gmail.com"
-    },
-    "records": {
-        "TXT": "dc813253a93a2f3b81fd4ccdd6c07e"
-    }
+  "owner": {
+    "username": "ctrlaltspace",
+    "email": "curiospacelabs@gmail.com"
+  },
+  "records": {
+    "TXT": "dc813253a93a2f3b81fd4ccdd6c07e"
+  }
 }
