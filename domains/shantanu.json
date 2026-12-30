@@ -3,9 +3,6 @@
     "username": "shantxnutiwari"
   },
   "records": {
-    "URL": "https://shantxnu.vercel.app"
-  },
-  "redirect_config": {
-    "redirect_paths": true
+    "CNAME": "d67d4843147ce447.vercel-dns-017.com"
   }
 }
