@@ -1,6 +1,7 @@
 {
     "owner": {
-        "username": "AlmostSuspense"
+        "username": "AlmostSuspense",
+        "discord": "almost.suspense"
     },
     "records": {
         "CNAME": "https://almostsuspense.github.io/camera-website/"
