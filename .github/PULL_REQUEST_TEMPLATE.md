@@ -18,7 +18,7 @@ DO NOT MODIFY OR REMOVE THIS TEMPLATE (INCLUDING REMOVING COMMENTS) OR YOUR PR W
 
 # Website Preview
 <!-- Provide a LINK (not a screenshot) to your website below between the start/end markers. -->
-<!-- This should be a LINK to the existing domain your website is on, NOT the is-a.dev domain you're applying for. (e.g. https://abc.vercel.app, https://abc.github.io) -->
+<!-- This should be a LINK to the existing domain your website is on, NOT the is-a.bot domain you're applying for. (e.g. https://abc.vercel.app, https://abc.github.io) -->
 
 <!-- WEBSITE_PREVIEW_START -->
 <!-- WEBSITE_PREVIEW_END -->
