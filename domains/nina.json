@@ -1,6 +1,7 @@
 {
   "owner": {
-    "username": "bzdvcvhjww-ai"
+    "username": "bzdvcvhjww-ai",
+    "discord": "DISCORD_NAME"
   },
   "records": {
     "CNAME": "ingress.bot-hosting.cloud"
