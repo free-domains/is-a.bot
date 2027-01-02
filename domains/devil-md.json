@@ -1,0 +1,9 @@
+{
+    "owner": {
+        "username": "DevilXeno1"
+    },
+    "description": "Website for DEVIL-MD WhatsApp bot (pairing/connect page)",
+    "records": {
+        "CNAME": "cname.vercel-dns.com"
+    }
+}
