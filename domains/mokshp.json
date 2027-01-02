@@ -3,7 +3,9 @@
     "username": "mokashdapagar-pixel",
     "email": "mokashdapagar@gmail.com"
   },
+  "proxied": true,
   "records": {
-    "CNAME": "mokashdapagar-pixel.github.io"
+    "CNAME": "mokshp.netlify.app",
+    "TXT": "57a3307e915b7d8ea667ed79637144d9"
   }
 }
