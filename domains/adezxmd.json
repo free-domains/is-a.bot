@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "adezX1",
+    "email": "adezx80@gmail.com"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
+  "proxied": false
+}
