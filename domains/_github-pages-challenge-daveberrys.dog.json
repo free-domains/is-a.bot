@@ -1,9 +1,9 @@
 {
-    "owner": {
-        "username": "daveberrys",
-        "email": "daveberry@blueson.tech"
-    },
-    "records": {
-        "TXT": "2f59c1593fe7d4908e78a6d25f19a4"
-    }
+  "owner": {
+    "username": "daveberrys",
+    "email": "daveberry@blueson.tech"
+  },
+  "records": {
+    "TXT": "2f59c1593fe7d4908e78a6d25f19a4"
+  }
 }
