@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "suromadu",
+    "email": "khabibie666@gmail.com"
+  },
+  "records": {
+    "CNAME": "cname.vercel-dns.com"
+  },
+  "proxied": false
+}
